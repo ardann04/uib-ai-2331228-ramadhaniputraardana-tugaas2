@@ -1,0 +1,4 @@
+title,imdbAverageRating,releaseYear,imdbNumVotes,movie_quality_score,movie_quality_category
+Movie C,8.0,2015,500000,8.444444444444445,High
+Movie A,7.5,2005,250000,8.346153846153847,High
+Movie B,6.2,1995,150000,6.127312775330397,Medium
